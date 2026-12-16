@@ -27,6 +27,7 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".SignUp"
+            android:name=".Splash"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

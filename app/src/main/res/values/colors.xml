@@ -2,4 +2,13 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="verde_envidia">#386641</color>
+    <color name="bosque_de_bambu">#6A994E</color>
+    <color name="pistacho_siliciano">#A7C957</color>
+    <color name="verde_amazonico">#104239</color>
+    <color name="blanco_led">#F2FBFF</color>
+    <color name="azul_python">#339299</color>
+    <color name="brindis_de_champan">#F2E8CF</color>
+    <color name="blanco_floral">#FFF7F2</color>
+    <color name="naranja_sari">#F17105</color>
 </resources>
